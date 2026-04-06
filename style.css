@@ -1,0 +1,98 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+    overflow-x: hidden;
+}
+
+/* Fundo com o GIF de fogo repetido */
+.fire-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('skeleton-burning.gif');
+    background-size: 200px;
+    opacity: 0.15;
+    z-index: -1;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(to bottom, #7a0000, transparent);
+}
+
+h1 {
+    font-size: 3rem;
+    text-shadow: 3px 3px #000;
+    letter-spacing: 5px;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #ccc;
+}
+
+.music-player {
+    text-align: center;
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #ff0000;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: #111;
+    border: 2px solid #333;
+    padding: 10px;
+    text-align: center;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    border-color: #ff0000;
+}
+
+.card img {
+    max-width: 100%;
+    height: auto;
+    filter: grayscale(50%);
+}
+
+.card:hover img {
+    filter: grayscale(0%);
+}
+
+.card p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #ff0000;
+}
+
+.fire-skeleton {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.fire-skeleton img {
+    width: 150px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #ff4500;
+}
